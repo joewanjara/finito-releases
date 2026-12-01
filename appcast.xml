@@ -1,37 +1,30 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Finito</title>
         <item>
-            <title>0.9.7</title>
-            <pubDate>Fri, 20 Nov 2026 22:01:18 +0300</pubDate>
+            <title>0.9.8</title>
+            <pubDate>Tue, 01 Dec 2026 06:44:34 +0300</pubDate>
             <link>https://github.com/joewanjara/finito-releases/releases</link>
-            <sparkle:version>54</sparkle:version>
-            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+            <sparkle:version>55</sparkle:version>
+            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Finito 0.9.7
+            <description sparkle:format="markdown"><![CDATA[# Finito 0.9.8
 
-- Support trackpad and Magic Mouse swipe dismissal on both the floating viewer and small assistant button, including phase-less Magic Mouse gestures.
-
-- Add online spelling, grammar, punctuation and style review connection support with correction suggestions and artwork locations; failed or unconfigured reviews are explicitly marked not checked.
-- Connect a Workers Free hosted review service with a daily free allowance and validated text spans; users do not need an API key or account.
-- Accept standard native file promises and image/PDF drag data from applications such as email clients, alongside regular and legacy file URLs.
-- Keep update checking, downloading and installation controls within Settings when started there, and align the rail update button with Settings.
-- Add a fixed translucent header and a full-width bottom edge fade to the complete Recent Files gallery.
-- Display the current local recognition or online review stage accurately.
-- Add developer credits and the Finito website to Settings.
-- Add a remembered Full window / Floating assistant launch preference for initial launch and reopening from the Dock.
-
-
-- Adopt the updated Icon Composer artwork for the app icon and in-app brand mark, preserving native appearance variants.
-- Verify compiled icon assets match the editable source before packaging.
+- Refine artwork canvas spacing, document titles, navigation and compact toolbar controls.
+- Keep Review/Apply and Export together in a consistent inspector footer.
+- Simplify the workspace and settings by removing standalone text extraction and colour utility panels.
+- Clarify local recognition and online artwork review, with improved review controls and response handling.
 ]]></description>
-            <enclosure url="https://github.com/joewanjara/finito-releases/releases/download/v0.9.7/Finito-0.9.7-macOS.zip" length="6980619" type="application/octet-stream" sparkle:edSignature="xK+pm3oKUHdb/+P2jHGLc+eD5aVCXNdfFXwRiwHLlEMaVWil/SIl8pkKA4PsVi/3cbTs+zkGGkxYvSsEXDS3AA=="></enclosure>
+            <enclosure url="https://github.com/joewanjara/finito-releases/releases/download/v0.9.8/Finito-0.9.8-macOS.zip" length="6843714" type="application/octet-stream" sparkle:edSignature="8+uHH8Z2VaV5beAPmRCwqu4u6fmjXndRE6SdYiIwHpZTQ7ox6sNzBJQPzt6rRhIp44I4Bj+IUI50gsM+CZ7oCA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: k0ynhc177IYK55z3lXNNAy56V/gzZtBNYSPdslQEJ+qKEX+3rQ/Vg2Q78K5Ic9HF6eeOSruemsfCwCZu80itDg==
-length: 2641
+</rss>
+<!-- sparkle-signatures:
+edSignature: MLu/yqBgXBrGo6W5eyELmcnokVmKXnN/ifz7LPdRvcA8ow1wKR3Gc3BX8wTd7DxUxk4vNSZH0by/qQ+D54/aAw==
+length: 1675
 -->
